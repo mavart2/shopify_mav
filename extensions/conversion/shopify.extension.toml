@@ -1,0 +1,21 @@
+type = "web_pixel_extension"
+name = "conversion"
+uid = "2fc8ae2c-7f48-4783-6aab-df9ddb5998a8d4b962c9"
+runtime_context = "strict"
+
+[customer_privacy]
+analytics = true
+marketing = true
+preferences = false
+sale_of_data = "enabled"
+
+[settings]
+type = "object"
+
+[settings.fields.accountID]
+name = "Account ID"
+description = "Account ID"
+type = "single_line_text_field"
+validations = [
+  { name = "min", value = "1" }
+]
